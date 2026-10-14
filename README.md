@@ -11,10 +11,19 @@ Repositório dedicado à minha aprendizagem e revisão da linguagem C++.
 
 ## Conteúdos
 
-- **01 — Primeiro programa:** `Hello, World!`, `cout` e estrutura básica de um programa.
+- [x] **01 — Primeiro programa:** `Hello, World!`, `cout` e estrutura básica de um programa.
+- [ ] **02 — Variáveis e tipos de dados:** `int`, `double`, `char`, `string` e `bool`.
+- [ ] **03 — Entrada de dados:** receber informações com `cin`.
+- [ ] **04 — Operadores:** realizar operações matemáticas e comparações.
+- [ ] **05 — Condições:** tomar decisões com `if` e `else`.
+- [ ] **06 — Ciclos:** repetir instruções com `for` e `while`.
+- [ ] **07 — Funções:** organizar e reutilizar código.
+- [ ] **08 — Arrays e strings:** trabalhar com coleções de dados e texto.
+- [ ] **09 — Projetos práticos:** aplicar os conceitos aprendidos.
 
 ## Tecnologias
 
 - C++
 - GCC (G++)
 - Visual Studio Code
+- Git e GitHub
