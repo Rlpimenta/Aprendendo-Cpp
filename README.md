@@ -27,3 +27,12 @@ Repositório dedicado à minha aprendizagem e revisão da linguagem C++.
 - GCC (G++)
 - Visual Studio Code
 - Git e GitHub
+
+## Compilar os exercícios
+
+Cada ficheiro contém o seu próprio `main()` e deve ser compilado separadamente.
+
+```bash
+g++ -std=c++17 -Wall -Wextra main.cpp -o primeiro.exe
+g++ -std=c++17 -Wall -Wextra exercicios/02-exercicios.cpp -o exercicio02.exe
+```
